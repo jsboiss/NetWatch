@@ -2,6 +2,8 @@
 
 Real-time network traffic dashboard with a neon aesthetic, built in C# with SkiaSharp.
 
+<img width="975" height="375" alt="image" src="https://github.com/user-attachments/assets/a280312c-aed5-4cf6-a887-8486822462c7" />
+
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0-purple)
 
