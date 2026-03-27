@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NetWatch.App/NetWatch.App.csproj" />
+    <Project Path="src/NetWatch.Core/NetWatch.Core.csproj" />
+    <Project Path="src/NetWatch.Platform/NetWatch.Platform.csproj" />
+    <Project Path="src/NetWatch.Rendering/NetWatch.Rendering.csproj" />
+  </Folder>
+</Solution>
